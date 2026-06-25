@@ -1,0 +1,94 @@
+DOCUMENTO DE ESPECIFICACIONES TÉCNICAS Y VISUALES: RETOBEL
+1. Sistema de Diseño e Identidad Visual (UI)
+Paleta de Colores (Estricta y Tecnológica):
+
+Fondo Principal: #FFFFFF (Blanco Puro). Da amplitud, limpieza y hace resaltar las imágenes.
+
+Texto Principal y Títulos: #0F172A (Gris pizarra ultra oscuro / casi negro). Es más elegante y menos agresivo a la vista que el negro puro (#000000), aportando un look tecnológico y de software moderno.
+
+Texto Secundario/Subtítulos: #475569 (Gris medio). Para descripciones y fechas.
+
+Líneas de División y Bordes: #E2E8F0 o #F1F5F9 (Gris clarísimo). Líneas de 1px muy finas para separar secciones de forma sutil, emulando planos arquitectónicos.
+
+Tipografía (Elegancia Geométrica):
+
+Títulos (H1, H2, H3): Inter o Plus Jakarta Sans (en peso Bold o Medium). Son fuentes tipográficas de corte tecnológico, muy limpias, con un espaciado entre letras (letter-spacing) ligeramente reducido (-0.02em) para los títulos grandes.
+
+Cuerpo de Texto: Inter (en peso Regular o Light, size: 16px, line-height: 1.6). Garantiza legibilidad absoluta y una estética impecable.
+
+Estilo de Imágenes y Elementos Visuales:
+
+Imágenes a sangre (bordes completamente rectos, sin esquinas redondeadas para mantener el aspecto estructural y arquitectónico).
+
+Uso masivo de espacios en blanco (padding vertical generoso). Las secciones deben "respirar" mucho.
+
+Transiciones sutiles en CSS (transition: all 0.3s ease) cuando el usuario pasa el cursor sobre los botones o servicios.
+
+2. Arquitectura de la Web (Estructura de Páginas)
+Proponemos una estructura web ágil de Página Única con Secciones Profundas (SPA) o Multi-página Limpia para optimizar el PageSpeed al máximo.
+
+SECCIÓN 1: El Hero (La Primera Impresión)
+Diseño: Un bloque limpio. En el lado izquierdo, tipografía imponente y un botón minimalista. En el lado derecho, una fotografía de alta resolución de un espacio acabado (un baño moderno o un salón reformado con líneas limpias).
+
+Titular Principal (H1): Espacios ejecutados con precisión de ingeniería.
+
+Subtítulo: Albañilería de alta calidad, reformas integrales y gestión técnica de proyectos en Gijón, Asturias.
+
+Botón principal (CTA): [ Iniciar Proyecto → ] (Fondo negro, letra blanca, diseño rectangular y estilizado).
+
+SECCIÓN 2: Filosofía y Enfoque (Acerca de)
+Diseño: Dos columnas. En la izquierda, un título simple: 01 / SOBRE RETOBEL. En la derecha, el texto refinado.
+
+Copy Corporativo:
+
+"En Retobel entendemos la construcción como la unión perfecta entre la artesanía tradicional y la planificación técnica. Nos enorgullece ofrecer un servicio de albañilería y reformas integrales donde la profesionalidad, el cumplimiento estricto de los plazos y la atención milimétrica al detalle son innegociables.
+
+Desde la renovación estructural hasta la gestión completa de la obra, abordamos cada proyecto —sin importar su escala— bajo los más altos estándares de calidad y las normativas vigentes del sector."
+
+SECCIÓN 3: Servicios Especializados (Grid Tecnológico)
+Diseño: Una cuadrícula interactiva de líneas finas (1px gris claro) sin fondo, donde cada celda es un servicio. Al pasar el ratón (hover), el texto se ilumina sutilmente. Cada servicio incluye un icono lineal minimalista.
+
+Bloque 1: Albañilería y Obra Estructural
+
+Copy: Ejecución técnica de proyectos residenciales y comerciales. Cimentación, tabiquería y reformas estructurales con máxima solidez y acabados limpios.
+
+Bloque 2: Sistemas de Tabiquería Seca (Pladur)
+
+Copy: Instalación avanzada de sistemas de yeso laminado para distribución de espacios, falsos techos y aislamiento acústico/térmico de alta eficiencia.
+
+Bloque 3: Instalaciones Hidrosanitarias (Fontanería)
+
+Copy: Soluciones y diagnósticos técnicos a medida. Renovación de redes de agua, optimización de presión, desagües y montajes térmicos profesionales.
+
+Bloque 4: Revestimientos y Alta Pintura
+
+Copy: Aplicación especializada de acabados superficiales. Preparación técnica de paramentos y pintura premium para interiores y exteriores.
+
+Bloque 5: Renovación Técnica de Baños
+
+Copy: Especialistas en la sustitución e instalación de platos de ducha y reforma integral de baños, optimizando el espacio y garantizando una estanqueidad absoluta.
+
+SECCIÓN 4: Galería de Proyectos (Visual e Impactante)
+Diseño: Bloques de imágenes grandes que muestran detalles constructivos impecables (un corte perfecto de pladur, un baño minimalista terminado, juntas de azulejos perfectas). Nada de fotos borrosas de obra sucia; fotos con buena luz y enfoque profesional.
+
+Interacción: Un selector simple en la parte superior para filtrar: [ Todos ] [ Reformas ] [ Baños ] [ Detalles Técnicos ].
+
+SECCIÓN 5: Contacto y Conversión (El Cierre Comercial)
+Diseño: Fondo gris ultra claro (#F8FAFC) para delimitar el final de la web. Formulario integrado a la izquierda con solo 3 campos (Nombre, Email, Cuéntanos tu proyecto) con líneas de entrada de texto minimalistas (sin cajas, solo la línea inferior).
+
+Datos de contacto a la derecha:
+
+Ubicación: Gijón, Asturias.
+
+Canal Directo: retobel@hotmail.com
+
+Pie de página (Footer): © 2026 Retobel. Todos los derechos reservados. Desarrollo técnico por LTEvo.
+
+3. Estrategia de Desarrollo (Enfoque LTEvo para el Cliente)
+Como parte de la ingeniería de este sitio, implementaremos los siguientes estándares para que la web no solo sea bonita, sino una herramienta de captación:
+
+SEO Local en Asturias: Configuración de etiquetas de datos estructurados (JSON-LD Schema de tipo HomeAndConstructionBusiness) vinculando el negocio a Gijón, Asturias, para que Google lo indexe de forma prioritaria cuando alguien busque "reformas en Gijón" o "cambio plato de ducha Gijón".
+
+Optimización PageSpeed: Compresión de todas las imágenes de la galería al formato moderno .webp o .avif y carga asíncrona (lazy loading). Al tener muchas imágenes, esto evitará que la web se ralentice, manteniendo el estándar de carga instantánea de LTEvo.
+
+Formulario Blindado: Implementación de validación nativa en el lado del cliente y servidor para evitar el spam en su correo de Hotmail.

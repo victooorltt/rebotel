@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #FAF9F5; /* Warm off-white / Alabaster / Cream */
+  --color-brand-charcoal: #1C1A17; /* Warm charcoal / Stone */
+  --color-brand-gold: #B59A7A; /* Muted antique gold */
+  --color-brand-gold-dark: #A88F6E; /* Champagne bronze */
+  --color-brand-border: #EBE6DD; /* Soft sand / Warm grey */
+  --color-brand-canvas: #F3EFE9; /* Soft warm beige/canvas */
+
+  --color-gold-50: #FAF9F5;
+  --color-gold-100: #F3EFE9;
+  --color-gold-200: #EBE6DD;
+  --color-gold-300: #D8D0C5;
+  --color-gold-400: #B59A7A;
+  --color-gold-500: #A88F6E;
+  --color-gold-600: #8E775A;
+  --color-gold-700: #745F47;
+  --color-gold-800: #5B4A37;
+  --color-gold-900: #443628;
+
+  --color-slate-50: #FAF9F5;
+  --color-slate-100: #F3EFE9;
+  --color-slate-200: #EBE6DD;
+  --color-slate-300: #D8D0C5;
+  --color-slate-400: #B59A7A;
+  --color-slate-500: #78716C;
+  --color-slate-600: #57534E;
+  --color-slate-700: #44403C;
+  --color-slate-800: #292524;
+  --color-slate-900: #1C1A17;
+
+  --font-display: "Inter", sans-serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-brand-charcoal);
+    background-color: var(--color-brand-bg);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-charcoal);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 300; /* Elegant light weight for Inter headings */
+    letter-spacing: -0.01em; /* clean tight kerning for large modern sans-serif headings */
+    color: var(--color-brand-charcoal);
+  }
+}
+
+/* Custom Utilities */
+.line-architectural {
+  border-color: var(--color-brand-border);
+}
+
+.text-justify-custom {
+  text-align: justify;
+  text-justify: inter-word;
+}

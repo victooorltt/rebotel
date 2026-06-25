@@ -1,0 +1,97 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+  url?: string;
+}
+
+const { 
+  title = "Retobel | Reformas e Instalaciones Técnicas en Gijón, Asturias", 
+  description = "Retobel es especialista en reformas integrales, albañilería, fontanería, pladur y cambio de platos de ducha en Gijón, Asturias. Diseños a medida con acabados limpios y de alta precisión.",
+  url = "https://www.retobel.com"
+} = Astro.props;
+
+// Schema JSON-LD structure to enhance SEO local indexing in Asturias.
+const schemaJson = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "@id": `${url}/#business`,
+  "name": "Retobel",
+  "description": "Albañilería de alta calidad, reformas integrales, pladur, fontanería y cambio de plato de ducha en Gijón, Asturias.",
+  "url": url,
+  "telephone": "", // Not specified, but property included for schema completeness
+  "email": "retobel@hotmail.com",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. de Gaspar García Laviana, 22, Gijon-Sur",
+    "addressLocality": "Gijón",
+    "addressRegion": "Asturias",
+    "postalCode": "33210",
+    "addressCountry": "ES"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "43.5357",
+    "longitude": "-5.6615"
+  },
+  "areaServed": [
+    {
+      "@type": "AdministrativeArea",
+      "name": "Gijón"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Asturias"
+    }
+  ],
+  "knowsAbout": [
+    "Reformas de baños",
+    "Cambio de plato de ducha",
+    "Tabiquería seca y Pladur",
+    "Fontanería residencial",
+    "Albañilería estructural",
+    "Pintura e interiores"
+  ]
+});
+---
+
+<!doctype html>
+<html lang="es" class="h-full scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    
+    <!-- SEO Optimization Meta Tags -->
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={url} />
+    
+    <!-- Open Graph (Facebook / LinkedIn) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:site_name" content="Retobel" />
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+
+    <!-- Google Fonts Preconnect and Loading (Optimized for PageSpeed) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet" />
+
+    <!-- Schema Structured Data for Local SEO (Asturias/Gijón) -->
+    <script type="application/ld+json" set:html={schemaJson} />
+  </head>
+  <body class="relative min-h-full flex flex-col selection:bg-gold-200 selection:text-slate-900 bg-brand-bg">
+    <slot />
+  </body>
+</html>

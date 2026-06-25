@@ -1,0 +1,190 @@
+---
+import ImagePlaceholder from './ImagePlaceholder.astro';
+
+const projects = [
+  {
+    id: "proj-1",
+    category: "banos",
+    title: "Baño Minimalista en Gijón Centro (tu proyecto propio)",
+    desc: "Reforma integral de baño utilizando microcemento, desagüe oculto y grifería empotrada negra mate.",
+    imgTitle: "Minimalist Microcement Bathroom Renovation",
+    imgSpecs: "Concealed drainage, linear LED warm illumination, structural matte finish, 1920x1080",
+    location: "Gijón, Asturias"
+  },
+  {
+    id: "proj-2",
+    category: "reformas",
+    title: "Reforma Integral de Ático (tu proyecto propio)",
+    desc: "Renovación estructural completa de vivienda, redistribución de espacios y optimización de iluminación natural.",
+    imgTitle: "Luxury Attic Open Space Renovation",
+    imgSpecs: "Exposed beams, premium oak parquet floor, architectural layout, natural warm light, 1920x1080",
+    location: "Somió, Gijón"
+  },
+  {
+    id: "proj-3",
+    category: "detalles",
+    title: "Encuentro Técnico de Yeso Laminado (tu proyecto propio)",
+    desc: "Detalle de ejecución de foseado para iluminación LED indirecta en placa de yeso laminado (Pladur) con acabado impecable.",
+    imgTitle: "Concealed LED Plasterboard Cove Detail",
+    imgSpecs: "Perfect drywall joints, seamless paint finish, macro technical focus, 1920x1080",
+    location: "Viesques, Gijón"
+  },
+  {
+    id: "proj-4",
+    category: "banos",
+    title: "Sustitución de Bañera por Plato de Ducha (tu proyecto propio)",
+    desc: "Obra de sustitución de bañera por plato de ducha de resina antideslizante extraplano a nivel de suelo con mampara minimalista.",
+    imgTitle: "Walk-in Resin Shower Tray Installation",
+    imgSpecs: "Flush floor transition, custom safety glass partition, grey slate tiling alignment, 1920x1080",
+    location: "Gijón Centro"
+  },
+  {
+    id: "proj-5",
+    category: "reformas",
+    title: "Muro de Piedra Tradicional Integrado (tu proyecto propio)",
+    desc: "Consolidación y rejuntado técnico de muro tradicional asturiano integrado en el diseño interior de un salón moderno.",
+    imgTitle: "Exposed Traditional Stone Wall Restoration",
+    imgSpecs: "Precision mortar joints, contrast architectural lighting, structural restoration, 1920x1080",
+    location: "Cabueñes, Asturias"
+  },
+  {
+    id: "proj-6",
+    category: "detalles",
+    title: "Instalación de Colector de Fontanería (tu proyecto propio)",
+    desc: "Montaje de cuadro técnico de distribución hidráulica multicapa con llaves de corte individuales y aislamiento térmico.",
+    imgTitle: "Hydraulic Manifold Assembly Detail",
+    imgSpecs: "Copper and PEX pipe alignments, technical layout, clean utility closet setup, 1920x1080",
+    location: "Gijón Centro"
+  }
+];
+---
+
+<section id="proyectos" class="relative bg-brand-bg">
+  <div class="max-w-7xl mx-auto px-6 md:px-8 py-20 md:py-32">
+    
+    <!-- Title & Navigation/Filter -->
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-16 pb-6 border-b border-brand-border/60">
+      <div>
+        <span class="text-[10px] font-sans tracking-[0.25em] text-brand-gold font-semibold block mb-4 uppercase">Galería de Obra</span>
+        <h2 class="text-3xl md:text-4xl font-display font-light text-brand-charcoal leading-tight">
+          Proyectos Recientes
+        </h2>
+      </div>
+      
+      <!-- Filter buttons (luxury gallery style) -->
+      <div class="flex flex-wrap gap-2 sm:gap-3" id="portfolio-filters">
+        <button 
+          data-filter="all" 
+          id="btn-filter-all" 
+          class="px-4 py-2 text-[10px] font-sans tracking-[0.2em] uppercase border border-brand-charcoal bg-brand-charcoal text-white transition-all duration-300 rounded-none cursor-pointer"
+        >
+          Todos
+        </button>
+        <button 
+          data-filter="reformas" 
+          id="btn-filter-reformas" 
+          class="px-4 py-2 text-[10px] font-sans tracking-[0.2em] uppercase border border-brand-border bg-transparent text-slate-600 hover:border-brand-charcoal hover:text-brand-charcoal transition-all duration-300 rounded-none cursor-pointer"
+        >
+          Reformas
+        </button>
+        <button 
+          data-filter="banos" 
+          id="btn-filter-banos" 
+          class="px-4 py-2 text-[10px] font-sans tracking-[0.2em] uppercase border border-brand-border bg-transparent text-slate-600 hover:border-brand-charcoal hover:text-brand-charcoal transition-all duration-300 rounded-none cursor-pointer"
+        >
+          Baños
+        </button>
+        <button 
+          data-filter="detalles" 
+          id="btn-filter-detalles" 
+          class="px-4 py-2 text-[10px] font-sans tracking-[0.2em] uppercase border border-brand-border bg-transparent text-slate-600 hover:border-brand-charcoal hover:text-brand-charcoal transition-all duration-300 rounded-none cursor-pointer"
+        >
+          Detalles Técnicos
+        </button>
+      </div>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10" id="portfolio-grid">
+      {projects.map((proj) => (
+        <article 
+          data-category={proj.category}
+          id={proj.id}
+          class="group flex flex-col justify-between border border-brand-border/40 p-4 transition-all duration-500 ease-out bg-brand-bg opacity-100 scale-100 hover:border-brand-border"
+        >
+          <div>
+            <!-- Decorative outline grid container -->
+            <div class="relative overflow-hidden mb-5">
+              <ImagePlaceholder 
+                title={proj.title}
+                specs=""
+                aspectClass="aspect-[4/3]"
+              />
+            </div>
+            
+            <div class="flex items-center justify-between text-[9px] font-sans tracking-[0.2em] text-slate-500 uppercase font-light mb-3">
+              <span class="text-brand-gold font-medium">{proj.category === 'banos' ? 'Baños' : proj.category === 'reformas' ? 'Reformas' : 'Detalle Técnico'}</span>
+              <span>{proj.location}</span>
+            </div>
+
+            <h3 class="font-display font-light text-xl text-brand-charcoal tracking-normal group-hover:text-brand-gold transition-colors duration-300">
+              {proj.title}
+            </h3>
+            
+            <p class="mt-2 text-xs text-slate-600 font-light leading-relaxed">
+              {proj.desc}
+            </p>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-brand-border/40 flex items-center justify-between">
+            <span class="text-[9px] font-sans tracking-[0.15em] text-slate-400 uppercase font-light">Completado</span>
+            <span class="text-brand-charcoal text-[10px] font-medium uppercase tracking-[0.2em] group-hover:text-brand-gold transition-colors duration-300 flex items-center gap-1">
+              Ver Ficha <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
+            </span>
+          </div>
+        </article>
+      ))}
+    </div>
+    
+  </div>
+</section>
+
+<script>
+  const filterButtons = document.querySelectorAll('#portfolio-filters button');
+  const projectCards = document.querySelectorAll('#portfolio-grid article');
+
+  filterButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      // Get filter value
+      const filter = button.getAttribute('data-filter');
+
+      // Update active button classes
+      filterButtons.forEach(btn => {
+        btn.classList.remove('bg-brand-charcoal', 'text-white', 'border-brand-charcoal');
+        btn.classList.add('bg-transparent', 'text-slate-600', 'border-brand-border');
+      });
+      button.classList.remove('bg-transparent', 'text-slate-600', 'border-brand-border');
+      button.classList.add('bg-brand-charcoal', 'text-white', 'border-brand-charcoal');
+
+      // Filter cards
+      projectCards.forEach(card => {
+        const category = card.getAttribute('data-category');
+        
+        if (filter === 'all' || category === filter) {
+          // Show card with fade transition
+          card.classList.remove('hidden');
+          setTimeout(() => {
+            card.classList.remove('opacity-0', 'scale-95');
+            card.classList.add('opacity-100', 'scale-100');
+          }, 10);
+        } else {
+          // Hide card with fade transition
+          card.classList.add('opacity-0', 'scale-95');
+          setTimeout(() => {
+            card.classList.add('hidden');
+          }, 300);
+        }
+      });
+    });
+  });
+</script>

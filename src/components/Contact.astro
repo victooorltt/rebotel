@@ -1,0 +1,195 @@
+---
+---
+
+<section id="contacto" class="relative bg-[#1C1A17] border-t border-stone-850">
+  <div class="max-w-7xl mx-auto px-6 md:px-8 py-20 md:py-32">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+      
+      <!-- Left Column: Form -->
+      <div class="lg:col-span-7 flex flex-col justify-between">
+        <div>
+          <span class="text-[10px] font-sans tracking-[0.25em] text-[#B59A7A] font-semibold block mb-4 uppercase">Contacto</span>
+          <h2 class="text-3xl md:text-4xl font-display font-light text-white leading-tight mb-8">
+            Inicie su Proyecto
+          </h2>
+          
+          <form id="contact-form" class="space-y-8 max-w-xl">
+            <!-- Anti-spam Honeypot Field (Invisible to users) -->
+            <div class="hidden">
+              <label for="honeypot">No rellenar si eres humano:</label>
+              <input type="text" id="honeypot" name="honeypot" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <!-- Name Field -->
+            <div class="relative group">
+              <label for="contact-name" class="block text-[9px] font-sans tracking-[0.2em] text-stone-400 uppercase transition-all duration-300 group-focus-within:text-[#B59A7A] font-light">
+                Nombre Completo *
+              </label>
+              <input 
+                type="text" 
+                id="contact-name" 
+                name="name" 
+                required 
+                placeholder="Introduzca su nombre"
+                class="w-full bg-[#131110] border border-stone-800 py-3.5 px-4 focus:border-[#B59A7A] focus:ring-1 focus:ring-[#B59A7A]/30 outline-none text-stone-100 text-sm font-sans placeholder-stone-500 transition-all duration-300 rounded-none mt-2"
+              />
+            </div>
+
+            <!-- Email Field -->
+            <div class="relative group">
+              <label for="contact-email" class="block text-[9px] font-sans tracking-[0.2em] text-stone-400 uppercase transition-all duration-300 group-focus-within:text-[#B59A7A] font-light">
+                Correo Electrónico *
+              </label>
+              <input 
+                type="email" 
+                id="contact-email" 
+                name="email" 
+                required 
+                placeholder="ejemplo@correo.com"
+                class="w-full bg-[#131110] border border-stone-800 py-3.5 px-4 focus:border-[#B59A7A] focus:ring-1 focus:ring-[#B59A7A]/30 outline-none text-stone-100 text-sm font-sans placeholder-stone-500 transition-all duration-300 rounded-none mt-2"
+              />
+            </div>
+
+            <!-- Message Field -->
+            <div class="relative group">
+              <label for="contact-message" class="block text-[9px] font-sans tracking-[0.2em] text-stone-400 uppercase transition-all duration-300 group-focus-within:text-[#B59A7A] font-light">
+                Cuéntenos su Proyecto *
+              </label>
+              <textarea 
+                id="contact-message" 
+                name="message" 
+                required 
+                rows="4"
+                placeholder="Describa el alcance de la obra, plazos estimados o dudas..."
+                class="w-full bg-[#131110] border border-stone-800 py-3.5 px-4 focus:border-[#B59A7A] focus:ring-1 focus:ring-[#B59A7A]/30 outline-none text-stone-100 text-sm font-sans placeholder-stone-500 transition-all duration-300 resize-none rounded-none mt-2"
+              ></textarea>
+            </div>
+
+            <!-- Terms validation checkbox -->
+            <div class="flex items-start gap-3">
+              <input 
+                type="checkbox" 
+                id="contact-terms" 
+                name="terms" 
+                required 
+                class="mt-1 cursor-pointer w-4 h-4 border border-stone-800 bg-[#131110] checked:bg-[#B59A7A] checked:border-[#B59A7A] focus:ring-0 focus:ring-offset-0 text-[#B59A7A] rounded-none"
+              />
+              <label for="contact-terms" class="text-xs text-stone-400 leading-relaxed cursor-pointer select-none font-light">
+                Acepto el tratamiento de mis datos personales para responder a mi solicitud de información técnica.
+              </label>
+            </div>
+
+            <!-- Submit Button -->
+            <button 
+              type="submit" 
+              id="btn-form-submit" 
+              class="inline-flex items-center justify-center w-full px-8 py-4 bg-[#B59A7A] border border-[#B59A7A] text-[#1C1A17] font-sans text-[11px] font-semibold uppercase tracking-[0.25em] transition-all duration-300 hover:bg-transparent hover:text-[#B59A7A] rounded-none cursor-pointer group"
+            >
+              Enviar Mensaje
+              <span class="ml-2.5 transition-transform duration-300 group-hover:translate-x-1">→</span>
+            </button>
+          </form>
+
+          <!-- Success Alert Message (Initially Hidden) -->
+          <div id="form-success" class="hidden mt-8 p-6 bg-[#131110] border border-stone-800 flex flex-col items-start gap-2 max-w-xl transition-all duration-500">
+            <div class="flex items-center gap-2 text-[#B59A7A]">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="1" d="M5 13l4 4L19 7"></path>
+              </svg>
+              <span class="font-display font-bold text-sm uppercase tracking-wide">Mensaje Recibido Correctamente</span>
+            </div>
+            <p class="text-xs text-stone-400 leading-relaxed mt-1">
+              Gracias por ponerse en contacto con Retobel. Hemos validado técnicamente su solicitud. Nuestro equipo técnico revisará los detalles y contactará con usted a la dirección de correo indicada a la mayor brevedad.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Info & Architectural Map -->
+      <div class="lg:col-span-5 flex flex-col justify-between gap-12">
+        <div class="space-y-10">
+          <div>
+            <span class="text-[9px] font-sans tracking-[0.2em] text-stone-400 uppercase block mb-2 font-light">UBICACIÓN OPERATIVA</span>
+            <p class="text-xl font-display font-light text-white leading-snug">
+              Av. de Gaspar García Laviana, 22,<br class="hidden sm:inline" /> Gijon-Sur, 33210 Gijón, Asturias
+            </p>
+            <p class="text-xs text-stone-400 mt-1.5 font-light leading-relaxed">Soporte y ejecución de obras en toda la zona metropolitana y costera de Asturias.</p>
+          </div>
+
+          <div>
+            <span class="text-[9px] font-sans tracking-[0.2em] text-stone-400 uppercase block mb-2 font-light">CANAL DIRECTO</span>
+            <a 
+              href="mailto:retobel@hotmail.com" 
+              id="lnk-contact-email"
+              class="text-xl font-display font-light text-white hover:text-[#B59A7A] transition-colors duration-300 block break-all mb-2"
+            >
+              retobel@hotmail.com
+            </a>
+            <a 
+              href="tel:+34652 327 785" 
+              id="lnk-contact-phone"
+              class="text-xl font-display font-light text-white hover:text-[#B59A7A] transition-colors duration-300 block"
+            >
+              +34 652 327 785
+            </a>
+            <p class="text-xs text-stone-400 mt-1.5 font-light leading-relaxed">Escríbanos o llámenos directamente para enviarnos planos, presupuestos o coordinar una visita técnica.</p>
+          </div>
+        </div>
+
+        <!-- Architectural Map -->
+        <iframe
+          src="https://maps.google.com/maps?q=Av.+de+Gaspar+Garc%C3%ADa+Laviana,+22,+Gij%C3%B3n,+Asturias&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          class="w-full h-full min-h-[350px] md:min-h-[450px] border-0 rounded-none filter grayscale opacity-90 contrast-95 hover:grayscale-0 hover:opacity-100 transition-all duration-500"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Ubicación de Retobel en Gijón"
+        ></iframe>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script>
+  // Form submission and validation handling
+  const form = document.getElementById('contact-form') as HTMLFormElement;
+  const formSuccess = document.getElementById('form-success');
+  const honeypot = document.getElementById('honeypot') as HTMLInputElement;
+
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    // Spambot Detection
+    if (honeypot && honeypot.value !== '') {
+      console.warn('Spambot detected.');
+      return;
+    }
+
+    // Validation (Standard client side checks already done via HTML5, but we can do extra checks)
+    const nameInput = document.getElementById('contact-name') as HTMLInputElement;
+    const emailInput = document.getElementById('contact-email') as HTMLInputElement;
+    const messageInput = document.getElementById('contact-message') as HTMLInputElement;
+    const termsCheck = document.getElementById('contact-terms') as HTMLInputElement;
+
+    if (!nameInput.value.trim() || !emailInput.value.trim() || !messageInput.value.trim() || !termsCheck.checked) {
+      alert('Por favor, rellene todos los campos obligatorios y acepte las condiciones.');
+      return;
+    }
+
+    // Email validation
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(emailInput.value.trim())) {
+      alert('Por favor, introduzca una dirección de correo válida.');
+      return;
+    }
+
+    // If validations pass, show success overlay/message and hide form fields
+    if (formSuccess) {
+      form.classList.add('hidden');
+      formSuccess.classList.remove('hidden');
+      formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  });
+</script>

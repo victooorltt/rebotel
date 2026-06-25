@@ -1,0 +1,24 @@
+---
+interface Props {
+  title: string;
+  specs: string;
+  className?: string;
+  aspectClass?: string;
+}
+
+const { 
+  title, 
+  specs, 
+  className = "", 
+  aspectClass = "aspect-video" 
+} = Astro.props;
+---
+
+<div class={`relative w-full overflow-hidden bg-brand-canvas border border-brand-border/30 group/img rounded-none select-none flex items-center justify-center p-8 transition-all duration-500 hover:bg-[#ebe6dd] ${aspectClass} ${className}`}>
+  <!-- Center Content -->
+  <div class="relative z-10 flex flex-col items-center text-center max-w-md px-6">
+    <h4 class="font-display italic font-light text-sm sm:text-base text-brand-charcoal/85 leading-relaxed">
+      “{title}”
+    </h4>
+  </div>
+</div>

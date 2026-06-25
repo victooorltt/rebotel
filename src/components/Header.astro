@@ -1,0 +1,142 @@
+---
+---
+
+<header class="sticky top-0 z-50 w-full bg-brand-bg/90 backdrop-blur-md border-b border-brand-border/80 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6 md:px-8 h-16 flex items-center justify-between">
+    <!-- Brand Logo -->
+    <a href="#" id="nav-logo" class="flex items-center gap-3.5 group">
+      <div class="relative w-9 h-9 border border-brand-charcoal/40 flex items-center justify-center transition-all duration-300 group-hover:border-brand-gold bg-transparent">
+        <span class="font-display font-light text-base text-brand-charcoal tracking-tighter transition-all duration-300 group-hover:text-brand-gold group-hover:scale-105">R</span>
+      </div>
+      <div class="flex flex-col">
+        <span class="font-display font-light text-xl tracking-[0.18em] text-brand-charcoal uppercase leading-none">Retobel</span>
+        <span class="text-[8px] font-mono tracking-[0.25em] text-slate-500 uppercase mt-1 group-hover:text-brand-gold transition-colors duration-300">Estudio de Reformas</span>
+      </div>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <nav class="hidden md:flex items-center gap-10">
+      <a href="#sobre-nosotros" id="nav-link-about" class="text-[11px] font-sans font-light tracking-[0.2em] uppercase text-slate-600 hover:text-slate-950 transition-colors duration-250 relative py-1 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-brand-gold after:transition-all after:duration-300 hover:after:w-full">
+        Sobre Nosotros
+      </a>
+      <a href="#servicios" id="nav-link-services" class="text-[11px] font-sans font-light tracking-[0.2em] uppercase text-slate-600 hover:text-slate-950 transition-colors duration-250 relative py-1 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-brand-gold after:transition-all after:duration-300 hover:after:w-full">
+        Servicios
+      </a>
+      <a href="#proyectos" id="nav-link-portfolio" class="text-[11px] font-sans font-light tracking-[0.2em] uppercase text-slate-600 hover:text-slate-950 transition-colors duration-250 relative py-1 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-brand-gold after:transition-all after:duration-300 hover:after:w-full">
+        Proyectos
+      </a>
+      <a href="#contacto" id="nav-link-contact" class="text-[11px] font-sans font-light tracking-[0.2em] uppercase text-slate-600 hover:text-slate-950 transition-colors duration-250 relative py-1 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-brand-gold after:transition-all after:duration-300 hover:after:w-full">
+        Contacto
+      </a>
+    </nav>
+
+    <!-- Desktop CTA -->
+    <div class="hidden md:block">
+      <a 
+        href="#contacto" 
+        id="btn-header-cta" 
+        class="inline-flex items-center justify-center px-5 py-2 border border-brand-charcoal text-brand-charcoal font-sans text-[10px] font-medium uppercase tracking-[0.2em] transition-all duration-300 hover:bg-brand-charcoal hover:text-brand-bg rounded-none"
+      >
+        Iniciar Proyecto
+      </a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button 
+      id="btn-mobile-menu" 
+      class="md:hidden p-2 text-brand-charcoal focus:outline-none" 
+      aria-label="Toggle navigation menu"
+      aria-expanded="false"
+    >
+      <svg id="icon-menu-open" class="w-6 h-6 transition-all duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="1" d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
+      <svg id="icon-menu-close" class="w-6 h-6 hidden transition-all duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="1" d="M6 18L18 6M6 6l12 12"></path>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Dropdown Navigation -->
+  <div 
+    id="mobile-dropdown" 
+    class="hidden md:hidden absolute top-16 left-0 w-full bg-brand-bg border-b border-brand-border transition-all duration-300 ease-in-out opacity-0"
+  >
+    <div class="flex flex-col px-6 py-6 gap-5 bg-brand-bg">
+      <a href="#sobre-nosotros" id="mobile-nav-link-about" class="text-xs font-sans font-light tracking-[0.2em] uppercase text-slate-800 hover:text-slate-950 py-2 border-b border-brand-border/60">
+        Sobre Nosotros
+      </a>
+      <a href="#servicios" id="mobile-nav-link-services" class="text-xs font-sans font-light tracking-[0.2em] uppercase text-slate-800 hover:text-slate-950 py-2 border-b border-brand-border/60">
+        Servicios
+      </a>
+      <a href="#proyectos" id="mobile-nav-link-portfolio" class="text-xs font-sans font-light tracking-[0.2em] uppercase text-slate-800 hover:text-slate-950 py-2 border-b border-brand-border/60">
+        Proyectos
+      </a>
+      <a href="#contacto" id="mobile-nav-link-contact" class="text-xs font-sans font-light tracking-[0.2em] uppercase text-slate-800 hover:text-slate-950 py-2 border-b border-brand-border/60">
+        Contacto
+      </a>
+      <a 
+        href="#contacto" 
+        id="mobile-btn-header-cta" 
+        class="inline-flex items-center justify-center w-full mt-2 py-3 border border-brand-charcoal text-brand-charcoal font-sans text-xs font-medium uppercase tracking-[0.2em] transition-all duration-300 hover:bg-brand-charcoal hover:text-brand-bg rounded-none"
+      >
+        Iniciar Proyecto
+      </a>
+    </div>
+  </div>
+</header>
+
+<script>
+  // Mobile menu interaction
+  const mobileMenuBtn = document.getElementById('btn-mobile-menu');
+  const mobileDropdown = document.getElementById('mobile-dropdown');
+  const iconMenuOpen = document.getElementById('icon-menu-open');
+  const iconMenuClose = document.getElementById('icon-menu-close');
+  const mobileLinks = mobileDropdown?.querySelectorAll('a');
+
+  function toggleMenu() {
+    const isExpanded = mobileMenuBtn?.getAttribute('aria-expanded') === 'true';
+    mobileMenuBtn?.setAttribute('aria-expanded', (!isExpanded).toString());
+    
+    if (isExpanded) {
+      // Close Menu
+      iconMenuOpen?.classList.remove('hidden');
+      iconMenuClose?.classList.add('hidden');
+      mobileDropdown?.classList.add('opacity-0');
+      setTimeout(() => {
+        mobileDropdown?.classList.add('hidden');
+      }, 150);
+    } else {
+      // Open Menu
+      mobileDropdown?.classList.remove('hidden');
+      setTimeout(() => {
+        mobileDropdown?.classList.remove('opacity-0');
+      }, 10);
+      iconMenuOpen?.classList.add('hidden');
+      iconMenuClose?.classList.remove('hidden');
+    }
+  }
+
+  mobileMenuBtn?.addEventListener('click', toggleMenu);
+
+  // Close menu when clicking link
+  mobileLinks?.forEach(link => {
+    link.addEventListener('click', () => {
+      // Toggle if menu is open
+      const isExpanded = mobileMenuBtn?.getAttribute('aria-expanded') === 'true';
+      if (isExpanded) {
+        toggleMenu();
+      }
+    });
+  });
+
+  // Handle header scroll shadow
+  window.addEventListener('scroll', () => {
+    const header = document.querySelector('header');
+    if (window.scrollY > 10) {
+      header?.classList.add('shadow-md', 'shadow-slate-100/40');
+    } else {
+      header?.classList.remove('shadow-md', 'shadow-slate-100/40');
+    }
+  });
+</script>
